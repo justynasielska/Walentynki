@@ -23,10 +23,6 @@
             margin: 0;
         }
 
-        .actions {
-            margin-top: 10px;
-        }
-
         .btn {
             background-color: #fa9292;
             border: none;
@@ -45,33 +41,10 @@
         .btn:hover {
             background-color: #F68B8B;
         }
-
-        .sub-btn {
-            background-color: #d97878;
-            padding: 12px 28px;
-            font-size: 14px;
-            margin-top: 18px;
-        }
-
-        .sub-btn:hover {
-            background-color: #c66868;
-        }
-
-        #extra-info {
-            display: none;
-            margin-top: 16px;
-            font-style: normal;
-            font-size: 18px;
-        }
     </style>
 </head>
 <body>
     <h1>Będziesz moją walentynką?</h1>
-
-    <div class="actions">
-        <button type="button" class="btn sub-btn" id="info-button">Kliknij tutaj</button>
-        <p id="extra-info">No to klikaj TAK na dole!</p>
-    </div>
 
     <form>
         <a href="photogrid.html" class="btn">TAK</a>
@@ -79,11 +52,6 @@
     </form>
 
     <script>
-        document.getElementById('info-button').addEventListener('click', function () {
-            const box = document.getElementById('extra-info');
-            box.style.display = box.style.display === 'block' ? 'none' : 'block';
-        });
-
         document.getElementById('no-button').addEventListener('mouseover', function () {
             this.style.position = 'fixed';
             this.style.left = Math.random() * 75 + '%';
