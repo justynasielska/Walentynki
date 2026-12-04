@@ -1,48 +1,97 @@
-<h1>A na koniec pooglądaj słodkie filmiki</h1>
-<h3 style="color:#d44444">KOCHAM CIĘ NAJMOCNIEJ KOCHANIEEE</h3>
-<div class="video">
-    <video width="400" controls>
-        <source src="videos/misie-1.mp4" type="video/mp4">
-    </video>    
-    <video width="400" controls>
-        <source src="videos/misie-2.mp4" type="video/mp4">
-    </video>    
-    <video width="400" controls>
-        <source src="videos/misie-3.mp4" type="video/mp4">
-    </video>
-</div>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Słodkie filmiki</title>
+    <style>
+        body {
+            background-image: url('images/background.png');
+            background-repeat: repeat;
+            background-size: auto;
+            background-position: center;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #d44444;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px 16px 40px;
+        }
 
-<div class="back-section">
-    <a href="photogrid.html" class="back-btn">Wróć do zdjęć</a>
-</div>
+        .video-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1320px;
+            margin: 24px auto;
+        }
 
-<style>
-    body {
-        background-image: url('images/background.png');
-        background-repeat: no-repeat;
-        background-size: cover;
-        background-position: center;
-        font-family: Arial, sans-serif;
-        text-align: center;
-    }
+        .video-grid video {
+            width: 380px;
+            max-width: 100%;
+            border-radius: 10px;
+            background-color: rgba(255, 255, 255, 0.85);
+        }
 
-    .back-section {
-        margin-top: 30px;
-        padding-bottom: 30px;
-    }
+        .back-section {
+            margin-top: 30px;
+            padding-bottom: 30px;
+        }
 
-    .back-btn {
-        background-color: #fa9292;
-        color: white;
-        padding: 12px 28px;
-        text-decoration: none;
-        font-size: 16px;
-        border-radius: 5px;
-        display: inline-block;
-    }
+        .back-btn {
+            background-color: #fa9292;
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 5px;
+            display: inline-block;
+        }
 
-    .back-btn:hover {
-        background-color: #F68B8B;
-        color: white;
-    }
-</style>
+        .back-btn:hover {
+            background-color: #F68B8B;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>A na koniec pooglądaj słodkie filmiki</h1>
+    <h3>KOCHAM CIĘ NAJMOCNIEJ KOCHANIEEE</h3>
+
+    <div class="video-grid">
+        <video controls>
+            <source src="videos/misie-1.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-2.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-3.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-4.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-5.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-6.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-7.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-8.mp4" type="video/mp4">
+        </video>
+        <video controls>
+            <source src="videos/misie-9.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="back-section">
+        <p>Powrót do zdjęć</p>
+        <a href="photogrid.html" class="back-btn">Wróć do zdjęć</a>
+    </div>
+</body>
+</html>
