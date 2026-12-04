@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<h1 style="align-content:center; padding: 70px">Będziesz moją walentynką?</h1>
+
+<form method="post">
+    <a href="photogrid.html">TAK</a>
+    <button type="submit" name="answer" value="no" id="no-button">NIE</button>
+</form>
+
+<footer>
+
+
+
+</footer>
+
+<script>
+    document.getElementById('no-button').addEventListener('mouseover', function () {
+        this.style.position = 'absolute';
+        this.style.left = Math.random() * 80 + '%';
+        this.style.top = Math.random() * 80 + '%';
+    });
+</script>
+
+<style>
+    body {
+        background-image: url('/background.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        color: #8B4B4B;
+        font-style:italic;
+    }
+
+    button {
+        background-color: #fa9292;
+        border: none;
+        color: white;
+        padding: 20px 40px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 10px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    button:hover {
+            background-color: #F68B8B;
+    }
+</style>
