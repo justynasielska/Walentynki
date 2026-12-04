@@ -2,8 +2,8 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nasze zdjęcia</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         body {
             background-image: url('images/background.png');
@@ -14,22 +14,8 @@
             color: #D06C6C;
             min-height: 100vh;
             margin: 0;
-            padding-bottom: 40px;
+            padding: 20px 16px 50px;
         }
-
-        .card {
-            background-color: rgba(255, 255, 255, 0.88);
-            padding: 12px;
-            border-radius: 10px;
-            height: 100%;
-        }
-
-            .card img {
-                width: 100%;
-                height: 220px;
-                object-fit: cover;
-                border-radius: 6px;
-            }
 
         .video-btn {
             background-color: #fa9292;
@@ -42,10 +28,65 @@
             margin: 8px 0 18px;
         }
 
-            .video-btn:hover {
-                background-color: #F68B8B;
-                color: white;
+        .video-btn:hover {
+            background-color: #F68B8B;
+            color: white;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1140px;
+            margin: 20px auto 0;
+        }
+
+        @media (max-width: 900px) {
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr);
             }
+        }
+
+        @media (max-width: 600px) {
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.88);
+            padding: 12px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .card-body {
+            padding: 12px 6px 4px;
+        }
+
+        .card-title {
+            margin: 0 0 6px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .card-text {
+            margin: 0;
+            font-size: 15px;
+            color: #555;
+        }
     </style>
 </head>
 <body>
@@ -60,178 +101,138 @@
 
     <p>Następnie pooglądaj nasze zdjęcia i powspominaj</p>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota30.jpg" alt="Morze">
-                    <div class="card-body">
-                        <h5 class="card-title">Morze</h5>
-                        <p class="card-text">DATA</p>
-                    </div>
-                </div>
+    <div class="photo-grid">
+        <div class="card">
+            <img src="images/fota30.jpg" alt="Morze">
+            <div class="card-body">
+                <h5 class="card-title">Morze</h5>
+                
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota31.jpg" alt="Master Truck">
-                    <div class="card-body">
-                        <h5 class="card-title">Master Truck</h5>
-                        <p class="card-text">DATA</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota31.jpg" alt="Master Truck">
+            <div class="card-body">
+                <h5 class="card-title">Master Truck</h5>
+               
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota32.jpg" alt="Morze">
-                    <div class="card-body">
-                        <h5 class="card-title">Morze</h5>
-                        <p class="card-text">DATA</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota32.jpg" alt="Morze">
+            <div class="card-body">
+                <h5 class="card-title">Morze</h5>
+                
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota33.jpg" alt="Wspólne spędzanie czasu">
-                    <div class="card-body">
-                        <h5 class="card-title">Wspólne spędzanie czasu</h5>
-                        <p class="card-text">DATA</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota33.jpg" alt="Wspólne spędzanie czasu">
+            <div class="card-body">
+                <h5 class="card-title">Wspólne spędzanie czasu</h5>
+              
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota34.jpg" alt="Sylwester">
-                    <div class="card-body">
-                        <h5 class="card-title">Sylwester</h5>
-                        <p class="card-text">DATA</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota34.jpg" alt="Sylwester">
+            <div class="card-body">
+                <h5 class="card-title">Sylwester</h5>
+          
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota35.jpg" alt="Krasiczyn">
-                    <div class="card-body">
-                        <h5 class="card-title">Krasiczyn</h5>
-                        <p class="card-text">DATA</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota35.jpg" alt="Krasiczyn">
+            <div class="card-body">
+                <h5 class="card-title">Krasiczyn</h5>
+              
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota1.jpg" alt="Studniówka">
-                    <div class="card-body">
-                        <h5 class="card-title">Studniówka</h5>
-                        <p class="card-text">27.01.2024</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota1.jpg" alt="Studniówka">
+            <div class="card-body">
+                <h5 class="card-title">Studniówka</h5>
+            
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota16.jpg" alt="Studniówka">
-                    <div class="card-body">
-                        <h5 class="card-title">Studniówka</h5>
-                        <p class="card-text">27.01.2024</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota16.jpg" alt="Studniówka">
+            <div class="card-body">
+                <h5 class="card-title">Studniówka</h5>
+                
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota3.jpg" alt="Studniówka">
-                    <div class="card-body">
-                        <h5 class="card-title">Studniówka</h5>
-                        <p class="card-text">27.01.2024</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota3.jpg" alt="Studniówka">
+            <div class="card-body">
+                <h5 class="card-title">Studniówka</h5>
+               
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota15.jpg" alt="Studniówka">
-                    <div class="card-body">
-                        <h5 class="card-title">Studniówka</h5>
-                        <p class="card-text">27.01.2024</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota15.jpg" alt="Studniówka">
+            <div class="card-body">
+                <h5 class="card-title">Studniówka</h5>
+             
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota22.jpg" alt="Dom">
-                    <div class="card-body">
-                        <h5 class="card-title">Dom</h5>
-                        <p class="card-text">29.06.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota22.jpg" alt="Dom">
+            <div class="card-body">
+                <h5 class="card-title">Dom</h5>
+              
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota4.jpg" alt="Sanówa">
-                    <div class="card-body">
-                        <h5 class="card-title">Sanówa</h5>
-                        <p class="card-text">11.08.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota4.jpg" alt="Sanówa">
+            <div class="card-body">
+                <h5 class="card-title">Sanówa</h5>
+              
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota5.jpg" alt="Koncert">
-                    <div class="card-body">
-                        <h5 class="card-title">Koncert</h5>
-                        <p class="card-text">27.08.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota5.jpg" alt="Koncert">
+            <div class="card-body">
+                <h5 class="card-title">Koncert</h5>
+     
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota8.jpg" alt="Park">
-                    <div class="card-body">
-                        <h5 class="card-title">Park</h5>
-                        <p class="card-text">09.11.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota8.jpg" alt="Park">
+            <div class="card-body">
+                <h5 class="card-title">Park</h5>
+                
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota20.jpg" alt="Dom">
-                    <div class="card-body">
-                        <h5 class="card-title">Dom</h5>
-                        <p class="card-text">12.11.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota20.jpg" alt="Dom">
+            <div class="card-body">
+                <h5 class="card-title">Dom</h5>
+                
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota10.jpg" alt="Dom">
-                    <div class="card-body">
-                        <h5 class="card-title">Dom</h5>
-                        <p class="card-text">03.12.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota10.jpg" alt="Dom">
+            <div class="card-body">
+                <h5 class="card-title">Dom</h5>
+            
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota11.jpg" alt="Dom">
-                    <div class="card-body">
-                        <h5 class="card-title">Dom</h5>
-                        <p class="card-text">26.12.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota11.jpg" alt="Dom">
+            <div class="card-body">
+                <h5 class="card-title">Dom</h5>
+               
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota12.jpg" alt="Rzeszów">
-                    <div class="card-body">
-                        <h5 class="card-title">Rzeszów</h5>
-                        <p class="card-text">28.12.2023</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota12.jpg" alt="Rzeszów">
+            <div class="card-body">
+                <h5 class="card-title">Rzeszów</h5>
+             
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img src="images/fota21.jpg" alt="Kopiec">
-                    <div class="card-body">
-                        <h5 class="card-title">Kopiec</h5>
-                        <p class="card-text">01.01.2024</p>
-                    </div>
-                </div>
+        </div>
+        <div class="card">
+            <img src="images/fota21.jpg" alt="Kopiec">
+            <div class="card-body">
+                <h5 class="card-title">Kopiec</h5>
+                
             </div>
         </div>
     </div>
